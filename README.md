@@ -6,6 +6,10 @@
 
 Point to a picture or tap it to hear Cantonese. The board includes 162 entries with Traditional Chinese, English and Jyutping. Give the person time to respond and check that you understood. **Help plays a phrase only. It cannot call for assistance.** Use this as a communication aid. It cannot assess a condition or contact emergency services. Language and pronunciation vary. Check the words with the person who will use them.
 
+## Practise together · 一齊練習
+
+[King Gai · 傾吓偈](https://king-gai-together.wenwei-xu-whales.chatgpt.site/) uses matching illustrations for Cantonese listening games, conversations and picture practice. Use one screen or pair a guide’s phone with a second screen. The apps are separate. Opening King Gai shares no selections from this board. [King Gai source](https://github.com/bluabaleno/king-gai).
+
 ## Use the board
 
 - Start with **Essentials**. Tap **I need…** for food, water, bathroom, repositioning, pain and help. Tap **Back to board** to resume.
